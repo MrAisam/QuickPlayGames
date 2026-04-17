@@ -1,0 +1,30 @@
+# Logs
+email_logs.txt
+*.log
+
+# Database exports
+*.sql
+
+# Environment / secrets
+.env
+.env.local
+config.local.php
+
+# Dependency folders (only if added later)
+node_modules/
+vendor/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Temp/cache
+tmp/
+temp/
+cache/
+
+desktop.ini
